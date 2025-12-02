@@ -15,9 +15,6 @@ A self-contained, Dockerized intermediate data-engineering project demonstrating
 * [Important env vars & file layout](#important-env-vars--file-layout)
 * [Key files explained (quick map)](#key-files-explained-quick-map)
 * [Where each requested feature is implemented](#where-each-requested-feature-is-implemented)
-* [Common troubleshooting & debugging tips](#common-troubleshooting--debugging-tips)
-* [Development notes & production considerations](#development-notes--production-considerations)
-* [License & contributors](#license--contributors)
 
 ---
 
