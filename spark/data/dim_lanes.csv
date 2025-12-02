@@ -1,0 +1,4 @@
+lane_id,origin_node,destination_node,region,mode
+L1,BLR_FC,MUM_DC,West,ROAD
+L2,BLR_FC,DEL_DC,North,ROAD
+L3,CHE_FC,HYD_DC,South,ROAD

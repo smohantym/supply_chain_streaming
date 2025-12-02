@@ -1,0 +1,4 @@
+carrier_id,carrier_name,preferred,lead_time_hours
+CARR_A,Fast Logistics,1,24
+CARR_B,Smart Transport,0,48
+CARR_C,SureShip,0,72
